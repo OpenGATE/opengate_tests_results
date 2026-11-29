@@ -779,6 +779,9 @@
     "actors/test085_free_flight_phsp_2_ff_mt.py": [
         true
     ],
+    "actors/test085_free_flight_scatter_parallel_world.py": [
+        true
+    ],
     "actors/test085_free_flight_spect_2a_ff_mt.py": [
         true
     ],
@@ -1245,6 +1248,15 @@
         true
     ],
     "geometry/test153_nm670_collimator_rotation.py": [
+        true
+    ],
+    "geometry/test154_image_regular_navigation.py": [
+        true
+    ],
+    "geometry/test155_image_mask_solid.py": [
+        true
+    ],
+    "geometry/test156_image_outside.py": [
         true
     ]
 }
