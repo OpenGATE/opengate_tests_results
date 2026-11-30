@@ -3,19 +3,19 @@
         true
     ],
     "misc/test002_g4string.py": [
-        true
+        ""
     ],
     "misc/test003_g4material.py": [
         ""
     ],
     "misc/test004_simple.py": [
-        ""
-    ],
-    "misc/test004_simple_mt.py": [
         true
     ],
-    "misc/test004_simple_subprocess.py": [
+    "misc/test004_simple_mt.py": [
         ""
+    ],
+    "misc/test004_simple_subprocess.py": [
+        true
     ],
     "misc/test004_simulation_stats_actor.py": [
         ""
@@ -30,10 +30,10 @@
         ""
     ],
     "geometry/test007_volumes.py": [
-        ""
+        true
     ],
     "actors/test008_dose_actor.py": [
-        true
+        ""
     ],
     "actors/test008_dose_actor_mt.py": [
         ""
@@ -48,25 +48,25 @@
         true
     ],
     "geometry/test009_voxels.py": [
-        ""
+        true
     ],
     "geometry/test009_voxels_dynamic.py": [
-        true
+        ""
     ],
     "geometry/test009_voxels_dynamic_jobs_merge.py": [
-        true
+        ""
     ],
     "geometry/test009_voxels_dynamic_jobs_split.py": [
         ""
     ],
     "geometry/test009_voxels_hu.py": [
-        true
-    ],
-    "geometry/test009_voxels_save_mat.py": [
         ""
     ],
-    "source/test010_generic_source.py": [
+    "geometry/test009_voxels_save_mat.py": [
         true
+    ],
+    "source/test010_generic_source.py": [
+        ""
     ],
     "source/test010_generic_source_angular_distribution.py": [
         ""
@@ -75,7 +75,7 @@
         ""
     ],
     "source/test010_generic_source_energy_spectrum_discrete.py": [
-        true
+        ""
     ],
     "source/test010_generic_source_energy_spectrum_histogram.py": [
         ""
@@ -84,16 +84,16 @@
         ""
     ],
     "source/test010_generic_source_thetaphi.py": [
-        true
+        ""
     ],
     "misc/test011_mt.py": [
         ""
     ],
     "source/test013_half_life.py": [
-        ""
+        true
     ],
     "source/test013_half_life_jobs_split.py": [
-        ""
+        true
     ],
     "physics/test013_phys_lists_1.py": [
         ""
@@ -102,13 +102,13 @@
         ""
     ],
     "physics/test013_phys_lists_6.py": [
-        ""
+        true
     ],
     "misc/test014_engine_1.py": [
         true
     ],
     "misc/test014_engine_2.py": [
-        ""
+        true
     ],
     "misc/test014_engine_3_mt.py": [
         ""
@@ -117,7 +117,7 @@
         ""
     ],
     "geometry/test015_iec_phantom_1.py": [
-        true
+        ""
     ],
     "geometry/test015_iec_phantom_2.py": [
         ""
@@ -144,10 +144,10 @@
         ""
     ],
     "geometry/test019_linac_elekta_versa_rt_plan_isocenter.py": [
-        ""
+        true
     ],
     "geometry/test019_linac_elekta_versa_with_mlc.py": [
-        ""
+        true
     ],
     "geometry/test019_linac_elekta_versa_with_mlc_phsp_source.py": [
         ""
@@ -168,10 +168,10 @@
         ""
     ],
     "geometry/test019_linac_phsp_source_mt.py": [
-        ""
+        true
     ],
     "geometry/test019_phsp_actor.py": [
-        ""
+        true
     ],
     "geometry/test019_phsp_actor_jobs_merge.py": [
         ""
@@ -180,7 +180,7 @@
         ""
     ],
     "misc/test020_profiling.py": [
-        ""
+        true
     ],
     "source/test021_voxel_source1.py": [
         ""
@@ -192,16 +192,16 @@
         ""
     ],
     "source/test022_half_life.py": [
-        true
+        ""
     ],
     "source/test022_half_life_ion.py": [
-        true
+        ""
     ],
     "source/test022_half_life_mt.py": [
         ""
     ],
     "actors/test023_filters.py": [
-        ""
+        true
     ],
     "actors/test023_filters_attribute.py": [
         ""
@@ -213,10 +213,10 @@
         true
     ],
     "actors/test023_filters_auxiliary_attribute.py": [
-        ""
+        true
     ],
     "actors/test023_filters_generic.py": [
-        true
+        ""
     ],
     "actors/test023_filters_generic2.py": [
         ""
@@ -225,7 +225,7 @@
         ""
     ],
     "actors/test023_filters_material.py": [
-        ""
+        true
     ],
     "actors/test023_filters_vector_component.py": [
         true
@@ -237,13 +237,13 @@
         true
     ],
     "actors/test023_last_interaction_position_auxiliary_attribute.py": [
-        true
+        ""
     ],
     "actors/test023_last_interaction_position_auxiliary_attribute_propagation.py": [
         ""
     ],
     "actors/test023_process_in_volume_attribute_hits.py": [
-        true
+        ""
     ],
     "actors/test023_process_in_volume_attribute_parallel_world.py": [
         ""
@@ -252,7 +252,7 @@
         ""
     ],
     "actors/test025_hits_collection_mt.py": [
-        ""
+        true
     ],
     "source/test026_simple_signal.py": [
         ""
@@ -261,13 +261,13 @@
         ""
     ],
     "geometry/test028_ge_nm670_spect_1_colli.py": [
-        ""
+        true
     ],
     "geometry/test028_ge_nm670_spect_2_hits.py": [
         ""
     ],
     "geometry/test028_ge_nm670_spect_2_hits_mt.py": [
-        ""
+        true
     ],
     "geometry/test028_ge_nm670_spect_3_proj.py": [
         true
@@ -294,7 +294,7 @@
         ""
     ],
     "geometry/test029_volume_time_rotation_1_process.py": [
-        ""
+        true
     ],
     "geometry/test029_volume_time_rotation_2.py": [
         ""
@@ -333,22 +333,22 @@
         ""
     ],
     "geometry/test033_rotation_spect_noaa.py": [
-        true
+        ""
     ],
     "geometry/test033_rotation_spect_noaa_mt.py": [
-        true
+        ""
     ],
     "source/test034_gan_phsp_linac.py": [
-        ""
+        true
     ],
     "source/test035a_dose_rate.py": [
-        ""
+        true
     ],
     "source/test035b_dose_rate_vrt.py": [
-        true
+        ""
     ],
     "source/test035c_dose_rate_cli.py": [
-        true
+        ""
     ],
     "source/test035d_dose_rate_bremsstrahlung.py": [
         ""
@@ -357,7 +357,7 @@
         ""
     ],
     "actors/test036_adder_depth_param.py": [
-        ""
+        true
     ],
     "actors/test036_adder_depth_repeat.py": [
         ""
@@ -372,7 +372,7 @@
         ""
     ],
     "actors/test036_proj_param_4_not_attached_to_param.py": [
-        true
+        ""
     ],
     "actors/test037_digi_attributes_list.py": [
         true
@@ -396,7 +396,7 @@
         true
     ],
     "source/test038_gan_phsp_spect_training_dataset_mt.py": [
-        ""
+        true
     ],
     "misc/test039_hits_memory_check.py": [
         ""
@@ -411,7 +411,7 @@
         ""
     ],
     "source/test040_gan_phsp_pet_training_dataset.py": [
-        ""
+        true
     ],
     "actors/test041_dose_actor.py": [
         ""
@@ -426,28 +426,28 @@
         ""
     ],
     "actors/test041_dose_actor_mt_cp_images_n_threads.py": [
-        true
+        ""
     ],
     "source/test042_gauss_gps.py": [
-        ""
+        true
     ],
     "source/test044_pbs.py": [
         ""
     ],
     "source/test044_pbs_rot_transl.py": [
-        ""
+        true
     ],
     "source/test044_pbs_source_to_volume.py": [
-        ""
+        true
     ],
     "source/test044_pbs_unfocused.py": [
-        true
-    ],
-    "source/test044_pbs_weight.py": [
         ""
     ],
-    "source/test046_rad.py": [
+    "source/test044_pbs_weight.py": [
         true
+    ],
+    "source/test046_rad.py": [
+        ""
     ],
     "source/test047_gan_vox_source_cond.py": [
         ""
@@ -471,7 +471,7 @@
         ""
     ],
     "actors/test050_let_actor_letd_mt.py": [
-        true
+        ""
     ],
     "actors/test051_adder_time_difference.py": [
         ""
@@ -498,34 +498,34 @@
         ""
     ],
     "source/test053_phid_10_all_ref_mt.py": [
-        ""
+        true
     ],
     "source/test053_phid_11_all_model_mt.py": [
-        ""
+        true
     ],
     "source/test053_phid_12_all_model_mt.py": [
-        ""
+        true
     ],
     "physics/test053_production_cuts.py": [
         true
     ],
     "physics/test053_production_cuts_repeated_volume.py": [
-        true
+        ""
     ],
     "physics/test053_step_limiter_mt.py": [
         ""
     ],
     "geometry/test054_parallel_geometry.py": [
-        ""
+        true
     ],
     "geometry/test054_parallel_geometry_proj.py": [
-        true
+        ""
     ],
     "geometry/test054b_parallel_geometry.py": [
         ""
     ],
     "geometry/test054c_free_flight_parallel.py": [
-        true
+        ""
     ],
     "geometry/test054d_scatter_split_ff.py": [
         ""
@@ -534,13 +534,13 @@
         ""
     ],
     "actors/test057_digit_efficiency.py": [
-        true
+        ""
     ],
     "geometry/test058_iec_six_spheres.py": [
         ""
     ],
     "source/test059_tpsource_LUT_beammodel.py": [
-        true
+        ""
     ],
     "source/test059_tpsource_MU_to_N.py": [
         ""
@@ -549,19 +549,19 @@
         ""
     ],
     "source/test059_tpsource_flat_generation_flag.py": [
-        true
+        ""
     ],
     "source/test059_tpsource_gantry_rot.py": [
         ""
     ],
     "source/test059_tpsource_number_of_primaries.py": [
-        true
+        ""
     ],
     "source/test059_tpsource_optics.py": [
         ""
     ],
     "source/test059_tpsource_optics_vbl.py": [
-        ""
+        true
     ],
     "source/test059_tpsource_range_ref_mt.py": [
         true
@@ -582,40 +582,40 @@
         ""
     ],
     "source/test060_phsp_source_translation.py": [
-        ""
+        true
     ],
     "source/test060_phsp_source_until_next_primary.py": [
-        ""
+        true
     ],
     "source/test061_tp_phs_source.py": [
-        ""
+        true
     ],
     "misc/test061_user_event_info_mt.py": [
         ""
     ],
     "misc/test062_apply_g4_cmds.py": [
-        ""
+        true
     ],
     "physics/test063_em_switches.py": [
-        true
+        ""
     ],
     "actors/test064_kill_actor_mt.py": [
-        ""
+        true
     ],
     "actors/test065_dose2water_from_edep2water_ct.py": [
-        ""
+        true
     ],
     "actors/test065_dose_from_edep_ct.py": [
-        true
+        ""
     ],
     "actors/test065_dose_from_edep_volume.py": [
-        true
+        ""
     ],
     "source/test066_phspsource_activity.py": [
         ""
     ],
     "actors/test066_stop_simulation_criteria_mt.py": [
-        ""
+        true
     ],
     "actors/test066_stop_simulation_criteria_multiple_runs_mt.py": [
         ""
@@ -630,16 +630,16 @@
         ""
     ],
     "misc/test069_sim_as_dict.py": [
-        ""
+        true
     ],
     "misc/test069_sim_from_dict.py": [
-        ""
+        true
     ],
     "actors/test070_4d_proton_dose.py": [
-        ""
+        true
     ],
     "geometry/test071_custom_geometry_changer.py": [
-        true
+        ""
     ],
     "source/test072_back_to_back_source.py": [
         ""
@@ -648,19 +648,19 @@
         true
     ],
     "actors/test072_coinc_sorter_step2_file_output.py": [
-        ""
+        true
     ],
     "actors/test072_coinc_sorter_step2_min_trans_diff.py": [
         ""
     ],
     "actors/test072_coinc_sorter_step2_removeMultiples.py": [
-        true
+        ""
     ],
     "actors/test072_coinc_sorter_step2_takeAllGoods.py": [
-        true
+        ""
     ],
     "actors/test072_coinc_sorter_step2_takeWinnerIfIsGood.py": [
-        ""
+        true
     ],
     "actors/test072_coinc_sorter_step2_takeWinnerOfGoods.py": [
         ""
@@ -672,31 +672,31 @@
         ""
     ],
     "geometry/test073_test3_intevo_tc99m_mt.py": [
-        true
+        ""
     ],
     "geometry/test073_test4_intevo_lu177_mt.py": [
-        true
+        ""
     ],
     "geometry/test073_test5_discovery_lu177_mt.py": [
-        true
+        ""
     ],
     "geometry/test073_test5_discovery_tc99m_mt.py": [
-        true
+        ""
     ],
     "physics/test074_optical_surfaces_pet_1.py": [
         ""
     ],
     "misc/test076_progress_bar_mt.py": [
-        ""
+        true
     ],
     "physics/test077_scatter.py": [
-        true
+        ""
     ],
     "misc/test078_check_userinfo.py": [
         ""
     ],
     "source/test079_acollin_b2b.py": [
-        true
+        ""
     ],
     "source/test079_acollin_e_plus_geant4_material.py": [
         ""
@@ -717,16 +717,16 @@
         ""
     ],
     "source/test079_acollin_ions_two_materials.py": [
-        ""
+        true
     ],
     "misc/test080_check_classes_are_processed.py": [
-        true
+        ""
     ],
     "misc/test080_check_initcpp_exists.py": [
-        true
+        ""
     ],
     "actors/test081_pgtle_stage1.py": [
-        true
+        ""
     ],
     "source/test081_simulation_optigan_with_random_seed.py": [
         ""
@@ -738,7 +738,7 @@
         ""
     ],
     "actors/test081_tle_4_high_energy.py": [
-        ""
+        true
     ],
     "actors/test081_tle_5_db.py": [
         ""
@@ -747,13 +747,13 @@
         ""
     ],
     "actors/test081_tle_7_vox_rd_HU.py": [
-        ""
+        true
     ],
     "actors/test082_kill_according_all_processes.py": [
-        ""
+        true
     ],
     "actors/test082_kill_according_processes.py": [
-        ""
+        true
     ],
     "actors/test082_kill_non_interacting_particles.py": [
         ""
@@ -762,7 +762,7 @@
         ""
     ],
     "actors/test083_actor_output_pickling.py": [
-        true
+        ""
     ],
     "actors/test083_test_operator_brem_splitting.py": [
         ""
@@ -777,10 +777,10 @@
         ""
     ],
     "actors/test085_free_flight_phsp_1_ref_mt.py": [
-        ""
+        true
     ],
     "actors/test085_free_flight_phsp_2_ff_mt.py": [
-        ""
+        true
     ],
     "actors/test085_free_flight_scatter_parallel_world.py": [
         ""
@@ -789,7 +789,7 @@
         ""
     ],
     "actors/test085_free_flight_spect_2b_fd_mt.py": [
-        ""
+        true
     ],
     "actors/test085_free_flight_spect_3_scatter_mt.py": [
         ""
@@ -807,13 +807,13 @@
         true
     ],
     "actors/test087_beam_quality_actor_re.py": [
-        ""
+        true
     ],
     "geometry/test087_volumes_with_and_without_repetition.py": [
         ""
     ],
     "actors/test088_emcalc_actor.py": [
-        true
+        ""
     ],
     "physics/test088_isotopes.py": [
         ""
@@ -825,7 +825,7 @@
         ""
     ],
     "geometry/test090_spect_config_1.py": [
-        ""
+        true
     ],
     "geometry/test090_spect_config_2a_mt.py": [
         ""
@@ -834,10 +834,10 @@
         ""
     ],
     "geometry/test090_spect_config_3.py": [
-        ""
+        true
     ],
     "geometry/test090_spect_config_4.py": [
-        true
+        ""
     ],
     "geometry/test090_spect_config_5.py": [
         ""
@@ -852,7 +852,7 @@
         ""
     ],
     "misc/test092_logger.py": [
-        ""
+        true
     ],
     "geometry/test093_derenzo.py": [
         ""
@@ -867,10 +867,10 @@
         ""
     ],
     "actors/test094_last_vertex_splitting_AA.py": [
-        true
+        ""
     ],
     "actors/test094_truncatedGaussian.py": [
-        ""
+        true
     ],
     "geometry/test095_spect_intevo_geom_param.py": [
         ""
@@ -879,7 +879,7 @@
         true
     ],
     "geometry/test095_spect_nm670_geom_param.py": [
-        ""
+        true
     ],
     "geometry/test095_spect_nm670_geom_plot.py": [
         ""
@@ -906,16 +906,16 @@
         ""
     ],
     "advanced_tests/electron_flash/test097_electron_flash_linac_helper.py": [
-        true
+        ""
     ],
     "actors/test097_pileup.py": [
-        ""
+        true
     ],
     "actors/test097_pileup_mt.py": [
         true
     ],
     "actors/test097_pileup_simulation.py": [
-        true
+        ""
     ],
     "advanced_tests/electron_flash/test097a_electron_flash_linac.py": [
         ""
@@ -927,7 +927,7 @@
         ""
     ],
     "advanced_tests/electron_flash/test097d_electron_flash_linac.py": [
-        true
+        ""
     ],
     "advanced_tests/electron_flash/test097e_electron_flash_linac.py": [
         true
@@ -942,22 +942,22 @@
         true
     ],
     "advanced_tests/electron_flash/test097i_electron_flash_linac.py": [
-        true
+        ""
     ],
     "actors/test098_coincidence_actor.py": [
-        true
+        ""
     ],
     "actors/test098_coincidence_actor_mt.py": [
         ""
     ],
     "actors/test098_coincidence_simulation.py": [
-        ""
+        true
     ],
     "physics/test098_optical_physics_voxelized_vol.py": [
         ""
     ],
     "source/test098_stop_simulation_at_max_primaries.py": [
-        ""
+        true
     ],
     "actors/test099_deposited_charge_actor.py": [
         ""
@@ -975,25 +975,25 @@
         ""
     ],
     "actors/test099_deposited_charge_actor_neutral.py": [
-        true
+        ""
     ],
     "actors/test099_deposited_charge_actor_positrons.py": [
-        true
+        ""
     ],
     "actors/test099_deposited_charge_actor_repeated.py": [
         ""
     ],
     "actors/test099_deposited_charge_actor_traversal.py": [
-        true
-    ],
-    "actors/test099_deposited_charge_actor_uncertainty.py": [
-        true
-    ],
-    "geometry/test099_fields_analytical_B.py": [
         ""
     ],
-    "geometry/test099_fields_analytical_E.py": [
+    "actors/test099_deposited_charge_actor_uncertainty.py": [
+        ""
+    ],
+    "geometry/test099_fields_analytical_B.py": [
         true
+    ],
+    "geometry/test099_fields_analytical_E.py": [
+        ""
     ],
     "geometry/test099_fields_api.py": [
         ""
@@ -1002,7 +1002,7 @@
         ""
     ],
     "geometry/test099_fields_custom_vs_native_E.py": [
-        ""
+        true
     ],
     "geometry/test099_fields_daughter_volume.py": [
         ""
@@ -1017,7 +1017,7 @@
         ""
     ],
     "geometry/test099_fields_mapped_vs_uniform_B.py": [
-        true
+        ""
     ],
     "geometry/test099_fields_mapped_vs_uniform_E.py": [
         ""
@@ -1032,13 +1032,13 @@
         ""
     ],
     "geometry/test099_fields_rotated_volume.py": [
-        ""
+        true
     ],
     "geometry/test099_fields_serialization.py": [
-        true
+        ""
     ],
     "geometry/test099_fields_stepper.py": [
-        true
+        ""
     ],
     "geometry/test099_fields_stepper_em.py": [
         ""
@@ -1053,7 +1053,7 @@
         ""
     ],
     "physics/test099_last_process_in_volume.py": [
-        true
+        ""
     ],
     "physics/test099_physics_list_registry.py": [
         ""
@@ -1068,25 +1068,25 @@
         ""
     ],
     "actors/test100_deadtime_simulation.py": [
-        true
+        ""
     ],
     "physics/test100_dna_em_regions.py": [
         ""
     ],
     "chemistry/test101_chemical_counting_actor.py": [
-        ""
-    ],
-    "actors/test101_dose_actor_per_run_output.py": [
         true
     ],
-    "chemistry/test102_chemical_counting_actor_aggregate_mt.py": [
+    "actors/test101_dose_actor_per_run_output.py": [
         ""
+    ],
+    "chemistry/test102_chemical_counting_actor_aggregate_mt.py": [
+        true
     ],
     "actors/test102_debug_actor.py": [
         ""
     ],
     "geometry/test102_gammex467.py": [
-        true
+        ""
     ],
     "chemistry/test103_chemistry_world.py": [
         ""
@@ -1107,10 +1107,10 @@
         ""
     ],
     "actors/test108_att_gamma_origin.py": [
-        ""
+        true
     ],
     "misc/test109_jobs_split.py": [
-        true
+        ""
     ],
     "misc/test110_jobs_status.py": [
         ""
@@ -1122,7 +1122,7 @@
         ""
     ],
     "misc/test111_jobs_run_sequential.py": [
-        true
+        ""
     ],
     "misc/test112_progress_status_report.py": [
         ""
@@ -1134,7 +1134,7 @@
         ""
     ],
     "misc/test114_split_run_merge_controller.py": [
-        ""
+        true
     ],
     "geometry/test115_tetrahedral_mesh.py": [
         ""
@@ -1143,7 +1143,7 @@
         true
     ],
     "geometry/test117_image_direction.py": [
-        true
+        ""
     ],
     "misc/test118_jobs_status_file_retry.py": [
         true
@@ -1161,13 +1161,13 @@
         ""
     ],
     "source/test124_voxel_source_mt_cdf_single_set.py": [
-        ""
-    ],
-    "actors/test125_projection_jobs_merge.py": [
         true
     ],
-    "source/test126_source_outside_world.py": [
+    "actors/test125_projection_jobs_merge.py": [
         ""
+    ],
+    "source/test126_source_outside_world.py": [
+        true
     ],
     "misc/test127_jobs_status.py": [
         ""
@@ -1206,16 +1206,16 @@
         ""
     ],
     "misc/test138_jobs_cli.py": [
-        ""
+        true
     ],
     "misc/test139_jobs_submitted_lost.py": [
-        ""
+        true
     ],
     "physics/test140_physics_list_optional_data.py": [
         ""
     ],
     "misc/test141_jobs_package.py": [
-        true
+        ""
     ],
     "actors/test142_biasing_processes_order.py": [
         ""
@@ -1224,7 +1224,7 @@
         ""
     ],
     "geometry/test144_repeat_param_not_added.py": [
-        true
+        ""
     ],
     "actors/test145_spatial_blurring_edges.py": [
         ""
@@ -1233,7 +1233,7 @@
         ""
     ],
     "physics/test147_very_long_decay_time.py": [
-        true
+        ""
     ],
     "actors/test148_projection_orientation.py": [
         true
