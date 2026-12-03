@@ -353,6 +353,9 @@
     "source/test035d_dose_rate_bremsstrahlung.py": [
         true
     ],
+    "source/test035e_dose_rate_regular_nav.py": [
+        true
+    ],
     "actors/test036_adder_depth_param.py": [
         true
     ],
@@ -1257,6 +1260,9 @@
         true
     ],
     "geometry/test156_image_outside.py": [
+        true
+    ],
+    "actors/test157_tle_split_step.py": [
         true
     ]
 }

@@ -353,6 +353,9 @@
     "source/test035d_dose_rate_bremsstrahlung.py": [
         true
     ],
+    "source/test035e_dose_rate_regular_nav.py": [
+        true
+    ],
     "actors/test036_adder_depth_param.py": [
         true
     ],
@@ -777,6 +780,9 @@
         true
     ],
     "actors/test085_free_flight_phsp_2_ff_mt.py": [
+        true
+    ],
+    "actors/test085_free_flight_scatter_parallel_world.py": [
         true
     ],
     "actors/test085_free_flight_spect_2a_ff_mt.py": [
@@ -1245,6 +1251,18 @@
         true
     ],
     "geometry/test153_nm670_collimator_rotation.py": [
+        true
+    ],
+    "geometry/test154_image_regular_navigation.py": [
+        true
+    ],
+    "geometry/test155_image_mask_solid.py": [
+        true
+    ],
+    "geometry/test156_image_outside.py": [
+        true
+    ],
+    "actors/test157_tle_split_step.py": [
         true
     ]
 }
