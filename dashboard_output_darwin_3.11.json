@@ -1264,5 +1264,8 @@
     ],
     "actors/test157_tle_split_step.py": [
         true
+    ],
+    "actors/test159_entering_exiting_attached_volume.py": [
+        true
     ]
 }
