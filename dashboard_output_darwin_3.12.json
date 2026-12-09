@@ -1267,5 +1267,29 @@
     ],
     "actors/test159_entering_exiting_attached_volume.py": [
         true
+    ],
+    "source/test160_fasty90.py": [
+        true
+    ],
+    "source/test160_fasty90_analog.py": [
+        true
+    ],
+    "source/test160_fasty90_config.py": [
+        true
+    ],
+    "source/test160_fasty90_kernel.py": [
+        true
+    ],
+    "source/test160_fasty90_mt.py": [
+        true
+    ],
+    "actors/test161_digitizer_run_end_batch_mt.py": [
+        true
+    ],
+    "actors/test167_volume_entry_splitting.py": [
+        true
+    ],
+    "actors/test168_volume_exit_cloning.py": [
+        true
     ]
 }
