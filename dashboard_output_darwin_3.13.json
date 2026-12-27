@@ -1291,5 +1291,11 @@
     ],
     "actors/test168_volume_exit_cloning.py": [
         true
+    ],
+    "geometry/test169_extruded_volume.py": [
+        true
+    ],
+    "actors/test170_readout_discretize_volume.py": [
+        true
     ]
 }

@@ -1080,7 +1080,7 @@
         true
     ],
     "chemistry\\test102_chemical_counting_actor_aggregate_mt.py": [
-        false
+        true
     ],
     "actors\\test102_debug_actor.py": [
         true

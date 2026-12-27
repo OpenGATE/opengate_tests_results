@@ -168,7 +168,7 @@
         true
     ],
     "geometry\\test019_linac_phsp_source_mt.py": [
-        false
+        true
     ],
     "geometry\\test019_phsp_actor.py": [
         true
